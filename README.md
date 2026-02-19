@@ -43,8 +43,8 @@ Implemented secure Google authentication using OAuth strategy and session handli
 
 ## 📫 Connect with Me
 
-- 🔗 LinkedIn: https://www.linkedin.com/in/YOUR-LINK  
-- 📧 Email: your.email@example.com  
+- 🔗 LinkedIn: https://www.linkedin.com/in/nithya-bikkanuru-36a6b3293/
+- 📧 Email: nithyabikkanuru@gmail.com
 
 ---
 
